@@ -67,5 +67,5 @@ or secrets.
 
 ---
 
-<sub>GHST Labs made SHADE's name and logo and runs the project. There's no trademark claim, only one request: the
+<sub>RG Digital made SHADE's name and logo and runs the project. There's no trademark claim, only one request: the
 licence allows it, but please don't rebrand SHADE and sell it as your own product.</sub>
