@@ -14,8 +14,8 @@
 SHADE is one open-source base for a business: its customers, bookings, orders and content in one place, with sign-in,
 permissions and privacy built in. Build its website, app or tools on top, and write only what's particular to that business.
 
-The business owns its setup outright. It runs on a server the business chooses, there are no licence keys, and if the
-business changes developer or host, it takes all of it along. SHADE is open source under Apache-2.0, so anyone may
+The setup belongs to the business. It runs on a server the business chooses, with no licence keys, and when the
+business changes developer or host, it takes everything with it: the database, the media and the modules it runs. SHADE is open source under Apache-2.0, so anyone may
 host it, run it and change it. Frontends in any framework read the content over the API: Astro, Next.js, Nuxt,
 SvelteKit or plain HTTP. It's built in the Netherlands for Europe first and follows EU rules by design, but it runs
 anywhere.
