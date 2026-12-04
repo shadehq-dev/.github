@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in this repository doesn't work as it should.
+labels: [bug, needs triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. **Is it a security vulnerability?** Then don't open an issue: report it privately, as SECURITY.md describes.
+        SHADE is pre-release; please search the existing issues first. A bug in SHADE itself belongs in shadehq-dev/shade.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest set of steps that shows the bug.
+      placeholder: |
+        1. Switch on the module
+        2. Open ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: This repository's version or commit, and SHADE's version or commit.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Node and Postgres versions, browser, how SHADE runs (pnpm dev, Docker, Coolify).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error messages
+      description: Remove passwords, tokens, email addresses and other personal data first.
+      render: text
