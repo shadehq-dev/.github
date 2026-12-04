@@ -6,13 +6,13 @@
 </p>
 
 <p align="center">
-  <strong>The source of truth for a business.</strong>
+  <strong>One open-source base for your business.</strong>
 </p>
 
 ---
 
-SHADE is the source of truth for a business: its customers, bookings, orders and content, with sign-in, permissions
-and privacy built in. Build its website, app or tools on top, and write only what's particular to that business.
+SHADE is one open-source base for a business: its customers, bookings, orders and content in one place, with sign-in,
+permissions and privacy built in. Build its website, app or tools on top, and write only what's particular to that business.
 
 The business owns its setup outright. It runs on a server the business chooses, there are no licence keys, and if the
 business changes developer or host, it takes all of it along. SHADE is open source under Apache-2.0, so anyone may
