@@ -21,12 +21,11 @@ SvelteKit or plain HTTP. It's built in the Netherlands for Europe first and foll
 anywhere.
 
 > [!NOTE]
-> SHADE is young. Version 0.1.0 isn't published yet and nothing runs in production. Work is paused for now, so there's
-> no date for it yet. Data formats, the API and the module SDK may still change between versions.
+> SHADE is young. [0.1.0-next.2](https://github.com/shadehq-dev/shade-docs/blob/main/content/7.project/3.changelog.md)
+> is a pre-release, 0.1.0 isn't out yet and nothing runs in production. Work is paused for now, so there's no date for
+> 0.1.0. Data formats, the API and the module SDK may still change between versions.
 
 ## Repositories
-
-The repositories open with the first release.
 
 | Repository | What it is |
 | --- | --- |
@@ -56,11 +55,11 @@ Every official module is free and public under Apache-2.0.
 
 ## Help and security
 
-Help with SHADE itself comes from the project, in the open: GitHub Discussions once the repositories are public.
-Help with one particular setup comes from the developer or host who built it; anyone may set SHADE up and look after
-it, with no partnership or permission needed. Please report
-vulnerabilities privately, to [security@shadehq.dev](mailto:security@shadehq.dev) or through GitHub's private
-reporting on the repository, never in a public issue.
+Help with SHADE itself comes from the project, in the open:
+[GitHub Discussions](https://github.com/shadehq-dev/shade/discussions). Help with one particular setup comes from the
+developer or host who built it; anyone may set SHADE up and look after it, with no partnership or permission needed.
+Please report vulnerabilities privately, to [security@shadehq.dev](mailto:security@shadehq.dev) or through GitHub's
+private reporting on the repository, never in a public issue.
 
 ## How it's built
 
